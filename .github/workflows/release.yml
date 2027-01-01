@@ -45,6 +45,6 @@ jobs:
           echo "ASSET_NAME=binstall-extra-fixture-${{ matrix.target }}-v${VERSION#v}.tar.gz" >> "$GITHUB_ENV"
 
       - name: Upload release asset
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: dist/${{ env.ASSET_NAME }}
